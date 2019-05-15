@@ -23,10 +23,14 @@ Voir code :
 <script defer src="https://code.getmdl.io/1.3.0/material.min.js"></script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
 ```
+<br>
 
 Des tutos de tensorFlow et des exemples peuvent être trouvé ici :
 * [Vidéo Youtube sur le tensorFlow](https://www.youtube.com/watch?v=dLp10CFIvxI)
 * [Code correspondant à la vidéo](https://github.com/CodingTrain/website/tree/master/CodingChallenges/CC_104_tf_linear_regression)
+
+
+<br><br>
 
 Le fichier index.html utilise 5 fichier JS qui permette de créer son propre réseau neuronal et de lui faire apprendre des positions de rectangle.
 
