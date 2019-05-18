@@ -1,6 +1,6 @@
 # Wiki test-tensorflow !
 
-Le projet utilise du JS pur et ne demande aucune installation particulière pour fonctionner, à part un navigateur internet. Il est recommandé d'avoir "Chrome" et "Firefox" d’installé. Certain fonctionnalité peuvent ne marché que avec firefox.
+Le projet utilise du JS pur et ne demande aucune installation particulière pour fonctionner, à part un navigateur internet. Il est recommandé d'avoir "Chrome" et "Firefox" d’installés. Certaines fonctionnalités peuvent ne marcher qu'avec Chrome (comme par exemple la manipulation des fichiers json).
 
 Les librairies JS utilisé sont :
 * [TensorFlow Version 0.11.1](https://js.tensorflow.org/api/0.11.1/)
