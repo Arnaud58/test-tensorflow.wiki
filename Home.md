@@ -28,6 +28,7 @@ Voir code :
 Des tutos de tensorFlow et des exemples peuvent être trouvé ici :
 * [Vidéo Youtube sur le tensorFlow](https://www.youtube.com/watch?v=dLp10CFIvxI)
 * [Code correspondant à la vidéo](https://github.com/CodingTrain/website/tree/master/CodingChallenges/CC_104_tf_linear_regression)
+* [App utilisant tensorFlow et expliquant les réseaux neuronaux](https://playground.tensorflow.org/?fbclid=IwAR0icud5ZGhdkZOY1vunGB_o5zv8d39uB1s4Dtq8cZ6LhW63N4M2mUHNJXg#activation=tanh&batchSize=10&dataset=spiral&regDataset=reg-plane&learningRate=0.03&regularizationRate=0&noise=0&networkShape=7,8,8,8&seed=0.87393&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=true&xSquared=false&ySquared=false&cosX=false&sinX=true&cosY=false&sinY=true&collectStats=false&problem=classification&initZero=false&hideText=false)
 
 
 <br><br>
