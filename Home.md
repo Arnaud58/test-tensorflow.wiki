@@ -1,5 +1,8 @@
 # Wiki test-tensorflow !
 
+Ce document est un complément du rapport que nous avons rédigé. <br/>
+À noter que la documentation détaillée des fonctions se trouve dans le dossier *doc* sur le dépôt Github.
+
 Le projet utilise du JS pur et ne demande aucune installation particulière pour fonctionner, à part un navigateur internet. Il est recommandé d'avoir "Chrome" et "Firefox" d’installés. Certaines fonctionnalités peuvent ne marcher qu'avec Chrome (comme par exemple la manipulation des fichiers json).
 
 Les librairies JS utilisé sont :
